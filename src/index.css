@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-brand-ink antialiased;
+  }
+
+  * {
+    @apply border-brand-navy/10;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-brand-navy px-6 py-3 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-brand-navyDark;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-navy transition duration-300 hover:-translate-y-0.5 hover:bg-brand-goldSoft;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-full border border-brand-navy/20 bg-white px-6 py-3 text-sm font-semibold text-brand-navy transition duration-300 hover:-translate-y-0.5 hover:border-brand-navy hover:bg-brand-mist;
+  }
+
+  .section-label {
+    @apply text-xs font-semibold uppercase tracking-[0.34em] text-brand-gold;
+  }
+
+  .card {
+    @apply rounded-[1.75rem] border border-brand-navy/10 bg-white p-7 shadow-soft;
+  }
+
+  .form-field {
+    @apply flex flex-col gap-3 text-sm font-semibold text-brand-navy;
+  }
+
+  .form-field input,
+  .form-field textarea,
+  .form-field select {
+    @apply rounded-2xl border border-brand-navy/10 bg-brand-mist/40 px-4 py-3 text-sm font-medium text-brand-ink outline-none transition focus:border-brand-gold focus:bg-white;
+  }
+
+  .popup-input {
+    @apply w-full rounded-2xl border border-brand-navy/10 bg-white px-4 py-3 text-[15px] text-brand-ink outline-none transition placeholder:text-brand-slate/70 focus:border-brand-gold focus:shadow-[0_0_0_4px_rgba(201,162,79,0.12)] min-[800px]:px-4 min-[800px]:py-3 min-[800px]:text-base;
+  }
+
+  .popup-error {
+    @apply mt-1 text-xs font-medium leading-4 text-red-600 min-[800px]:text-sm;
+  }
+
+  .btn-popup {
+    @apply inline-flex items-center justify-center rounded-[1.2rem] bg-gradient-to-r from-brand-navy to-[#5b3df5] px-6 py-3 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:shadow-lift min-[800px]:rounded-[1.35rem] min-[800px]:px-7 min-[800px]:py-3 min-[800px]:text-base;
+  }
+}
